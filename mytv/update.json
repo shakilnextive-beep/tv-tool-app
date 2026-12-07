@@ -1,10 +1,10 @@
 {
-  "version": "1.0.3",
-  "notes": "New name: Screen Box, with a new look: an Apple TV style home (clock, date, big app name, glass dock), a SCREEN BOX intro and the Montserrat font. With no internet the TV waits on the intro with a loading circle and opens as soon as it is online. Settings button on the phone remote; English everywhere; Turn off is instant. Old copies are removed after the update.",
-  "date": "2026-11-17",
+  "version": "1.0.4",
+  "notes": "Your computer's screen no longer turns off by itself while Screen Box is open (Mac). Nothing else changes.",
+  "date": "2026-12-07",
   "mac": {
-    "url": "https://github.com/shakilnextive-beep/tv-tool-app/releases/download/mytv-v1.0.3/MyTV-mac-1.0.3.zip",
-    "sha256": "503a560a3948ad4f542db5b5734f61362f6f395d7d0058e0ca0f2bce75e13e5b",
-    "size": 29416424
+    "url": "https://github.com/shakilnextive-beep/tv-tool-app/releases/download/mytv-v1.0.4/MyTV-mac-1.0.4.zip",
+    "sha256": "f6162183e8ff2c0354fdec9f0a381ec512f08de09600208aed75937966e329cc",
+    "size": 29417788
   }
 }
