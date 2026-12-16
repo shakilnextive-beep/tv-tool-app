@@ -1,7 +1,7 @@
 {
- "versionCode": 6,
- "version": "1.5",
- "notes": "Three themes for the TV home: Classic (light in the app's colour), Movies (a big new movie picture) and Posters (a moving poster wall).",
- "url": "https://github.com/shakilnextive-beep/tv-tool-app/releases/download/remote-v1.5/ScreenBoxRemote-1.5.apk",
- "sha256": "ad08fb807f904f39ef1c526c8032a694c404f9c70e8e468aebfe63a77beab0bd"
+ "versionCode": 7,
+ "version": "1.6",
+ "notes": "A fourth theme for the TV home: Bright, light and pastel with big app icons.",
+ "url": "https://github.com/shakilnextive-beep/tv-tool-app/releases/download/remote-v1.6/ScreenBoxRemote-1.6.apk",
+ "sha256": "63fd62152d919ec98f57f702ea1a88152033e903e8ea3768eb3101ca61ccf2df"
 }
