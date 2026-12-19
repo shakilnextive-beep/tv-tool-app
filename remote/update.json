@@ -1,7 +1,7 @@
 {
- "versionCode": 7,
- "version": "1.6",
- "notes": "A fourth theme for the TV home: Bright, light and pastel with big app icons.",
- "url": "https://github.com/shakilnextive-beep/tv-tool-app/releases/download/remote-v1.6/ScreenBoxRemote-1.6.apk",
- "sha256": "63fd62152d919ec98f57f702ea1a88152033e903e8ea3768eb3101ca61ccf2df"
+ "versionCode": 8,
+ "version": "1.7",
+ "notes": "Two new buttons: Free up space (old installer files and apps you do not use) and Go To Default (back to how the TV was on the first day).",
+ "url": "https://github.com/shakilnextive-beep/tv-tool-app/releases/download/remote-v1.7/ScreenBoxRemote-1.7.apk",
+ "sha256": "9d1a33c3c9be9f105776b45ec028eb8bed0750ff878ad68873e7f5942442c9a2"
 }
